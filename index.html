@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFF6EC">
+  <title>Nebenkostenabrechnung-Rechner 2026/2027 — Betriebskosten, Vorauszahlung &amp; Nachzahlung | Nebenblick</title>
+  <meta name="description" content="Kostenloser Nebenkosten-Rechner: Betriebskosten je Kostenart und Umlageschlüssel (Wohnfläche, Personen, Verbrauch) eingeben, Vorauszahlungen abziehen und Nachzahlung oder Guthaben berechnen — mit übersichtlicher Aufstellung, Kopier-Link und ohne Anmeldung.">
+  <meta name="keywords" content="nebenkostenabrechnung rechner, nebenkosten rechner, betriebskosten rechner, nebenkostenabrechnung selbst berechnen, nachzahlung guthaben berechnen, umlageschlüssel wohnfläche, umlageschlüssel personen, verbrauchsanteil, heizkostenverordnung, betrkv, § 556 bgb, vorauszahlung, nebenkostenabrechnung 2026, nebenkostenabrechnung 2027, wohnflächenanteil berechnen, heizkosten rechner, betriebskosten umlegen">
+  <meta name="author" content="KJI Studio">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="mgAqCzNkf-Hafx-MFRhesnmiX5JUXHTx2pTtI01GIb0" />
+  <link rel="canonical" href="https://koreansumilim.github.io/nebenkosten-rechner/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nebenblick — Nebenkostenabrechnung-Rechner">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Nebenkostenabrechnung-Rechner 2026/2027 — Betriebskosten, Vorauszahlung &amp; Nachzahlung | Nebenblick">
+  <meta property="og:description" content="Betriebskosten nach Wohnfläche, Personen oder Verbrauch aufteilen, Vorauszahlungen abziehen und Nachzahlung oder Guthaben berechnen — mit Aufstellung nach § 2 BetrKV.">
+  <meta property="og:url" content="https://koreansumilim.github.io/nebenkosten-rechner/">
+  <meta property="og:image" content="https://koreansumilim.github.io/nebenkosten-rechner/previews/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nebenblick — Nebenkostenabrechnung-Rechner mit Quittung, Nachzahlung oder Guthaben">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nebenkostenabrechnung-Rechner — Nebenblick">
+  <meta name="twitter:description" content="Betriebskosten nach Wohnfläche, Personen oder Verbrauch aufteilen — Nachzahlung oder Guthaben berechnen.">
+  <meta name="twitter:image" content="https://koreansumilim.github.io/nebenkosten-rechner/previews/og.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FFF1E2'/%3E%3Cpath d='M32 12 12 29h7v22h26V29h7z' fill='%23C96A44'/%3E%3Crect x='27' y='36' width='10' height='15' rx='2' fill='%23FFF6EC'/%3E%3Crect x='21' y='29' width='7' height='7' rx='1.5' fill='%23F6D889'/%3E%3Crect x='36' y='29' width='7' height='7' rx='1.5' fill='%231F6F78'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie berechnet man die Nebenkosten für eine Wohnung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Gesamtkosten jeder Kostenart werden auf die Mieter verteilt — je nach Umlageschlüssel nach Wohnfläche, Personenzahl oder Verbrauch. Ihr Anteil ergibt sich aus Ihrem Wohnflächenanteil (Wohnfläche der Wohnung geteilt durch die Gesamtwohnfläche), Ihrem Personenanteil oder Ihrem Verbrauchsanteil. Von der Summe Ihrer Anteile werden die geleisteten Vorauszahlungen abgezogen: Ist der Betrag höher, entsteht eine Nachzahlung; ist er niedriger, ein Guthaben. Der Rechner stellt genau diese Schritte in einer Aufstellung dar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Umlageschlüssel gibt es für Betriebskosten?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Üblich sind die Wohnfläche (m²), die Zahl der Personen und der Verbrauch. Welcher Schlüssel gilt, ergibt sich aus dem Mietvertrag und muss dort wirksam vereinbart sein. Bei Wohnfläche und Personen wird nach dem Verhältnis verteilt (zum Beispiel 68 m² von 320 m² = 21,25 %). Verbrauchsabhängig abgerechnet werden vor allem Heizung und Warmwasser nach der Heizkostenverordnung."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie hoch ist mein Anteil nach Wohnfläche?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ihr Wohnflächenanteil ist Ihre Wohnfläche geteilt durch die Gesamtwohnfläche des Gebäudes. Bei 68 m² von 320 m² beträgt er 21,25 %. Diesen Prozentsatz wendet der Rechner auf alle Kostenarten an, die nach Wohnfläche abgerechnet werden — etwa Grundsteuer, Reinigung, Beleuchtung, Versicherung oder Gartenpflege."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie werden Heizung und Warmwasser abgerechnet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nach § 7 und § 8 der Heizkostenverordnung müssen mindestens 50 % und höchstens 70 % der Heiz- und Warmwasserkosten nach dem erfassten Verbrauch verteilt werden; der Rest wird nach Wohnfläche aufgeteilt. In der Praxis liegt die Verbrauchsquote meist bei 60 % bis 70 %. Den verbrauchsabhängigen Teil können Sie im Rechner über den Schlüssel „Verbrauch“ und Ihren Verbrauchsanteil in Prozent abbilden; fragen Sie Ihre Hausverwaltung nach diesem Wert."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bis wann muss der Vermieter die Nebenkostenabrechnung zustellen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nach § 556 Abs. 3 BGB muss die Abrechnung dem Mieter spätestens bis zum Ablauf des zwölften Monats nach Ende des Abrechnungszeitraums mitgeteilt werden. Nach Ablauf dieser Frist kann der Vermieter eine Nachforderung nur noch geltend machen, wenn er die verspätete Mitteilung nicht zu vertreten hat. Ein Guthaben muss er dagegen auch nach Ablauf der Frist auszahlen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie lange kann ich Einwendungen gegen die Abrechnung erheben?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Einwendungen gegen die Abrechnung müssen dem Vermieter spätestens bis zum Ablauf des zwölften Monats nach Zugang der Abrechnung mitgeteilt werden (§ 556 Abs. 3 Satz 5 BGB). Nach dieser Frist sind Einwendungen ausgeschlossen, es sei denn, Sie haben die Verspätung nicht zu vertreten. Prüfen Sie die Abrechnung deshalb zeitnah, zum Beispiel mit diesem Rechner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was ist der Unterschied zwischen Vorauszahlung und Nachzahlung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Vorauszahlung ist ein monatlicher Abschlag auf die Betriebskosten, den Sie das Jahr über an den Vermieter zahlen. Nach Ende des Abrechnungszeitraums werden die tatsächlichen Kosten aufgeteilt. Liegen Ihre tatsächlichen Kosten über den geleisteten Vorauszahlungen, müssen Sie die Differenz als Nachzahlung leisten. Liegen sie darunter, erhalten Sie die Differenz als Guthaben zurück."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was ist ein Guthaben und wann muss es ausgezahlt werden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ein Guthaben entsteht, wenn Ihre geleisteten Vorauszahlungen höher sind als Ihr Anteil an den tatsächlichen Betriebskosten. Der Vermieter muss das Guthaben auszahlen beziehungsweise mit der nächsten Miete verrechnen. Das Guthaben ist nach der Abrechnung fällig; eine Zahlungsfrist von 30 Tagen nach Zugang der Abrechnung ist üblich, für die Auszahlung eines Guthabens gilt eine solche Frist aber nicht automatisch. Verlangen Sie die Auszahlung schriftlich mit Fristsetzung."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Kostenarten sind nach § 2 BetrKV umlagefähig?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "§ 2 BetrKV nennt 17 laufende Kostenarten, unter anderem Grundsteuer, Wasser und Entwässerung, Heizung, Warmwasser, Aufzug, Müllbeseitigung, Gebäudereinigung, Gartenpflege, Beleuchtung, Schornsteinreinigung, Sach- und Haftpflichtversicherung, Hauswart, Gemeinschaftsantenne, Wäschepflege sowie sonstige Betriebskosten. Umlagefähig ist nur, was im Mietvertrag wirksam vereinbart ist; Instandhaltung und Verwaltungskosten gehören nicht dazu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ist der Rechner verbindlich?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Nebenblick ist ein kostenloses Hilfsmittel zur ersten Orientierung und ersetzt keine Rechts- oder Steuerberatung. Die Ergebnisse sind vereinfachte Schätzungen auf Grundlage der Betriebskostenverordnung (BetrKV), der Heizkostenverordnung und von § 556 BGB in der am 23. Dezember 2026 geprüften Fassung. Für eine verbindliche Prüfung Ihrer Abrechnung wenden Sie sich an einen Mieterverein, eine Anwältin oder einen Anwalt oder Ihre Steuerberatung."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Nebenblick — Nebenkostenabrechnung-Rechner",
+    "url": "https://koreansumilim.github.io/nebenkosten-rechner/",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Web",
+    "inLanguage": "de",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+    "publisher": { "@type": "Organization", "name": "KJI Studio" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#rechner">Direkt zum Rechner</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Nebenblick Startseite">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="32" height="32" fill="none">
+            <rect width="40" height="40" rx="12" fill="#C96A44"/>
+            <path d="M20 8 8 18.5h4.5V31h15V18.5H32z" fill="#FFF6EC"/>
+            <rect x="17" y="22" width="6" height="9" rx="1.5" fill="#1F6F78"/>
+            <rect x="12.5" y="18.5" width="4" height="4" rx="1" fill="#F6D889"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Nebenblick</strong>
+          <small>Nebenkosten-Rechner nach BetrKV &amp; HeizKV · von KJI Studio</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Bereiche">
+        <a href="#rechner">Rechner</a>
+        <a href="#anleitung">So geht’s</a>
+        <a href="#kostenarten">Kostenarten</a>
+        <a href="#faq">FAQ</a>
+        <a href="#quellen">Quellen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Kostenloser Rechner · Betriebskosten nach BetrKV &amp; HeizKV · Stand 2026/2027</p>
+          <h1 id="hero-title">Nebenkosten&shy;abrechnung <em>selbst nachrechnen</em></h1>
+          <p class="hero-sub">Geben Sie die Kostenarten des Gebäudes, Ihre Wohnfläche, die Personenzahl und Ihre Vorauszahlungen ein. Nebenblick rechnet jeden Umlageschlüssel nach — und zeigt Ihnen in einer klaren Quittung, ob eine <strong>Nachzahlung</strong> oder ein <strong>Guthaben</strong> herauskommt.</p>
+          <div class="hero-chips" aria-label="Wichtige Merkmale">
+            <span class="chip chip-clay">Wohnfläche · Personen · Verbrauch</span>
+            <span class="chip chip-butter">Vorauszahlung → Nachzahlung / Guthaben</span>
+            <span class="chip chip-petrol">§ 556 BGB · 12-Monats-Frist</span>
+            <span class="chip chip-mint">Ohne Anmeldung</span>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Beispiel auf einen Blick">
+          <p class="hero-card-kicker">So rechnet Nebenblick</p>
+          <div class="hero-fact"><span class="hero-fact-num">68 m²</span><span class="hero-fact-text"><strong>von 320 m² Wohnfläche</strong>ergibt 21,25 % Anteil</span></div>
+          <div class="hero-fact"><span class="hero-fact-num">3 / 12</span><span class="hero-fact-text"><strong>Personen</strong>ergeben 25 % Anteil</span></div>
+          <div class="hero-fact"><span class="hero-fact-num">24 %</span><span class="hero-fact-text"><strong>Verbrauchsanteil</strong>bei Heizung &amp; Warmwasser</span></div>
+          <p class="hero-card-note">Beispielwerte · § 2 BetrKV · HeizKV § 7/§ 8 · § 556 Abs. 3 BGB · geprüft am 23.12.2026</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== RECHNER ============================== -->
+    <section id="rechner" class="calc-section" aria-labelledby="calc-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Der Rechner</p>
+          <h2 id="calc-title">Was kostet Ihre Wohnung wirklich?</h2>
+          <p class="sec-sub">Kostenarten einzeln oder als Summe eingeben — Nebenblick verteilt jede Position nach dem passenden Schlüssel und stellt Ihre persönliche Abrechnung zusammen.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="card form-card">
+            <form id="nb-form" novalidate>
+              <!-- A: Grunddaten -->
+              <fieldset class="block">
+                <legend><span class="block-no">A</span> Gebäude &amp; Wohnung</legend>
+                <div class="mini-grid">
+                  <div class="field">
+                    <label for="area-total">Gesamtwohnfläche des Gebäudes <span class="unit">m²</span></label>
+                    <input type="number" id="area-total" name="area-total" min="0" step="1" inputmode="decimal" value="320" autocomplete="off">
+                  </div>
+                  <div class="field">
+                    <label for="area-unit">Wohnfläche Ihrer Wohnung <span class="unit">m²</span></label>
+                    <input type="number" id="area-unit" name="area-unit" min="0" step="1" inputmode="decimal" value="68" autocomplete="off">
+                  </div>
+                  <div class="field">
+                    <label for="persons-total">Personen im Gebäude <span class="unit">Anzahl</span></label>
+                    <input type="number" id="persons-total" name="persons-total" min="0" step="1" inputmode="numeric" value="12" autocomplete="off">
+                  </div>
+                  <div class="field">
+                    <label for="persons-unit">Personen in Ihrer Wohnung <span class="unit">Anzahl</span></label>
+                    <input type="number" id="persons-unit" name="persons-unit" min="0" step="1" inputmode="numeric" value="3" autocomplete="off">
+                  </div>
+                </div>
+                <p class="hint" id="share-preview">Ihr Wohnflächenanteil: — · Personenanteil: —</p>
+              </fieldset>
+
+              <!-- B: Kostenarten -->
+              <fieldset class="block">
+                <legend><span class="block-no">B</span> Kostenarten</legend>
+                <div class="mode-toggle" role="radiogroup" aria-label="Eingabeart">
+                  <label class="mode-opt"><input type="radio" name="mode" id="mode-items" value="items" checked> <span>Kostenarten einzeln</span></label>
+                  <label class="mode-opt"><input type="radio" name="mode" id="mode-sum" value="sum"> <span>Nur Gesamtbetrag (Summe)</span></label>
+                </div>
+
+                <div id="items-block">
+                  <div class="cost-head" aria-hidden="true">
+                    <span>Kostenart</span><span>Gesamtkosten</span><span>Schlüssel</span><span>Anteil</span>
+                  </div>
+
+                  <div class="cost-row" data-id="grundsteuer">
+                    <div class="cost-name"><strong>Grundsteuer</strong><small>§ 2 Nr. 1 BetrKV · öffentliche Lasten</small></div>
+                    <div class="cell"><label class="sr-only" for="cost-grundsteuer">Grundsteuer gesamt in Euro</label><input type="number" id="cost-grundsteuer" min="0" step="1" inputmode="decimal" value="1480" autocomplete="off"><span class="cell-suffix">€</span></div>
+                    <select id="key-grundsteuer" aria-label="Umlageschlüssel Grundsteuer">
+                      <option value="area" selected>Wohnfläche</option><option value="persons">Personen</option><option value="consumption">Verbrauch %</option>
+                    </select>
+                    <div class="share-wrap" id="share-wrap-grundsteuer" hidden>
+                      <label class="sr-only" for="share-grundsteuer">Verbrauchsanteil Grundsteuer in Prozent</label>
+                      <input type="number" id="share-grundsteuer" min="0" max="100" step="1" inputmode="decimal" value="0" placeholder="%" autocomplete="off" disabled><span class="cell-suffix">%</span>
+                    </div>
+                  </div>
+
+                  <div class="cost-row" data-id="wasser">
+                    <div class="cost-name"><strong>Wasser &amp; Entwässerung</strong><small>§ 2 Nr. 2–3 BetrKV</small></div>
+                    <div class="cell"><label class="sr-only" for="cost-wasser">Wasser und Entwässerung gesamt in Euro</label><input type="number" id="cost-wasser" min="0" step="1" inputmode="decimal" value="1760" autocomplete="off"><span class="cell-suffix">€</span></div>
+                    <select id="key-wasser" aria-label="Umlageschlüssel Wasser und Entwässerung">
+                      <option value="area" selected>Wohnfläche</option><option value="persons">Personen</option><option value="consumption">Verbrauch %</option>
+                    </select>
+                    <div class="share-wrap" id="share-wrap-wasser" hidden>
+                      <label class="sr-only" for="share-wasser">Verbrauchsanteil Wasser und Entwässerung in Prozent</label>
+                      <input type="number" id="share-wasser" min="0" max="100" step="1" inputmode="decimal" value="0" placeholder="%" autocomplete="off" disabled><span class="cell-suffix">%</span>
+                    </div>
+                  </div>
+
+                  <div class="cost-row" data-id="heizung">
+                    <div class="cost-name"><strong>Heizung &amp; Warmwasser</strong><small>§ 2 Nr. 4–6 BetrKV · HeizKV § 7/§ 8</small></div>
+                    <div class="cell"><label class="sr-only" for="cost-heizung">Heizung und Warmwasser gesamt in Euro</label><input type="number" id="cost-heizung" min="0" step="1" inputmode="decimal" value="3600" autocomplete="off"><span class="cell-suffix">€</span></div>
+                    <select id="key-heizung" aria-label="Umlageschlüssel Heizung und Warmwasser">
+                      <option value="area">Wohnfläche</option><option value="persons">Personen</option><option value="consumption" selected>Verbrauch %</option>
+                    </select>
+                    <div class="share-wrap" id="share-wrap-heizung">
+                      <label class="sr-only" for="share-heizung">Verbrauchsanteil Heizung und Warmwasser in Prozent</label>
+                      <input type="number" id="share-heizung" min="0" max="100" step="1" inputmode="decimal" value="24" placeholder="%" autocomplete="off"><span class="cell-suffix">%</span>
+                    </div>
+                  </div>
+
+                  <div class="cost-row" data-id="muell">
+                    <div class="cost-name"><strong>Müllbeseitigung</strong><small>§ 2 Nr. 8 BetrKV</small></div>
+                    <div class="cell"><label class="sr-only" for="cost-muell">Müllbeseitigung gesamt in Euro</label><input type="number" id="cost-muell" min="0" step="1" inputmode="decimal" value="980" autocomplete="off"><span class="cell-suffix">€</span></div>
+                    <select id="key-muell" aria-label="Umlageschlüssel Müllbeseitigung">
+                      <option value="area">Wohnfläche</option><option value="persons" selected>Personen</option><option value="consumption">Verbrauch %</option>
+                    </select>
+                    <div class="share-wrap" id="share-wrap-muell" hidden>
+                      <label class="sr-only" for="share-muell">Verbrauchsanteil Müllbeseitigung in Prozent</label>
+                      <input type="number" id="share-muell" min="0" max="100" step="1" inputmode="decimal" value="0" placeholder="%" autocomplete="off" disabled><span class="cell-suffix">%</span>
+                    </div>
+                  </div>
+
+                  <div class="cost-row" data-id="reinigung">
+                    <div class="cost-name"><strong>Hausreinigung &amp; Hauswart</strong><small>§ 2 Nr. 9 · 14 BetrKV</small></div>
+                    <div class="cell"><label class="sr-only" for="cost-reinigung">Hausreinigung und Hauswart gesamt in Euro</label><input type="number" id="cost-reinigung" min="0" step="1" inputmode="decimal" value="2100" autocomplete="off"><span class="cell-suffix">€</span></div>
+                    <select id="key-reinigung" aria-label="Umlageschlüssel Hausreinigung und Hauswart">
+                      <option value="area" selected>Wohnfläche</option><option value="persons">Personen</option><option value="consumption">Verbrauch %</option>
+                    </select>
+                    <div class="share-wrap" id="share-wrap-reinigung" hidden>
+                      <label class="sr-only" for="share-reinigung">Verbrauchsanteil Hausreinigung und Hauswart in Prozent</label>
+                      <input type="number" id="share-reinigung" min="0" max="100" step="1" inputmode="decimal" value="0" placeholder="%" autocomplete="off" disabled><span class="cell-suffix">%</span>
+                    </div>
+                  </div>
+
+                  <div class="cost-row" data-id="strom">
+                    <div class="cost-name"><strong>Beleuchtung (Gemeinschaftsstrom)</strong><small>§ 2 Nr. 11 BetrKV</small></div>
+                    <div class="cell"><label class="sr-only" for="cost-strom">Beleuchtung gesamt in Euro</label><input type="number" id="cost-strom" min="0" step="1" inputmode="decimal" value="420" autocomplete="off"><span class="cell-suffix">€</span></div>
+                    <select id="key-strom" aria-label="Umlageschlüssel Beleuchtung">
+                      <option value="area" selected>Wohnfläche</option><option value="persons">Personen</option><option value="consumption">Verbrauch %</option>
+                    </select>
+                    <div class="share-wrap" id="share-wrap-strom" hidden>
+                      <label class="sr-only" for="share-strom">Verbrauchsanteil Beleuchtung in Prozent</label>
+                      <input type="number" id="share-strom" min="0" max="100" step="1" inputmode="decimal" value="0" placeholder="%" autocomplete="off" disabled><span class="cell-suffix">%</span>
+                    </div>
+                  </div>
+
+                  <div class="cost-row" data-id="versicherung">
+                    <div class="cost-name"><strong>Sach- &amp; Haftpflichtversicherung</strong><small>§ 2 Nr. 13 BetrKV</small></div>
+                    <div class="cell"><label class="sr-only" for="cost-versicherung">Versicherung gesamt in Euro</label><input type="number" id="cost-versicherung" min="0" step="1" inputmode="decimal" value="520" autocomplete="off"><span class="cell-suffix">€</span></div>
+                    <select id="key-versicherung" aria-label="Umlageschlüssel Versicherung">
+                      <option value="area" selected>Wohnfläche</option><option value="persons">Personen</option><option value="consumption">Verbrauch %</option>
+                    </select>
+                    <div class="share-wrap" id="share-wrap-versicherung" hidden>
+                      <label class="sr-only" for="share-versicherung">Verbrauchsanteil Versicherung in Prozent</label>
+                      <input type="number" id="share-versicherung" min="0" max="100" step="1" inputmode="decimal" value="0" placeholder="%" autocomplete="off" disabled><span class="cell-suffix">%</span>
+                    </div>
+                  </div>
+
+                  <div class="cost-row" data-id="garten">
+                    <div class="cost-name"><strong>Gartenpflege &amp; Sonstiges</strong><small>§ 2 Nr. 10 · 17 BetrKV</small></div>
+                    <div class="cell"><label class="sr-only" for="cost-garten">Gartenpflege und Sonstiges gesamt in Euro</label><input type="number" id="cost-garten" min="0" step="1" inputmode="decimal" value="640" autocomplete="off"><span class="cell-suffix">€</span></div>
+                    <select id="key-garten" aria-label="Umlageschlüssel Gartenpflege">
+                      <option value="area" selected>Wohnfläche</option><option value="persons">Personen</option><option value="consumption">Verbrauch %</option>
+                    </select>
+                    <div class="share-wrap" id="share-wrap-garten" hidden>
+                      <label class="sr-only" for="share-garten">Verbrauchsanteil Gartenpflege in Prozent</label>
+                      <input type="number" id="share-garten" min="0" max="100" step="1" inputmode="decimal" value="0" placeholder="%" autocomplete="off" disabled><span class="cell-suffix">%</span>
+                    </div>
+                  </div>
+
+                  <p class="cost-total-line">Summe der Kostenarten: <strong id="items-total">—</strong></p>
+                </div>
+
+                <div id="sum-block" hidden>
+                  <div class="mini-grid">
+                    <div class="field">
+                      <label for="sum-total">Betriebskosten gesamt <span class="unit">€</span></label>
+                      <input type="number" id="sum-total" min="0" step="1" inputmode="decimal" value="11500" autocomplete="off">
+                    </div>
+                    <div class="field">
+                      <label for="sum-key">Umlageschlüssel</label>
+                      <select id="sum-key">
+                        <option value="area" selected>Wohnfläche (m²)</option>
+                        <option value="persons">Personen</option>
+                        <option value="consumption">Verbrauch (%)</option>
+                      </select>
+                    </div>
+                    <div class="field" id="sum-share-wrap" hidden>
+                      <label for="sum-share">Verbrauchsanteil <span class="unit">%</span></label>
+                      <input type="number" id="sum-share" min="0" max="100" step="1" inputmode="decimal" value="24" autocomplete="off">
+                    </div>
+                  </div>
+                  <p class="hint">Für eine schnelle Übersicht, wenn nur die Summe aller umlagefähigen Betriebskosten vorliegt. Ein Schlüssel gilt dann für den gesamten Betrag.</p>
+                </div>
+              </fieldset>
+
+              <!-- C: Vorauszahlungen -->
+              <fieldset class="block">
+                <legend><span class="block-no">C</span> Vorauszahlungen</legend>
+                <div class="mini-grid two">
+                  <div class="field">
+                    <label for="prepaid-monthly">Monatliche Vorauszahlung <span class="unit">€</span></label>
+                    <input type="number" id="prepaid-monthly" min="0" step="1" inputmode="decimal" value="210" autocomplete="off">
+                  </div>
+                  <div class="field">
+                    <label for="prepaid-months">Anzahl Monate <span class="unit">Monate</span></label>
+                    <input type="number" id="prepaid-months" min="0" max="36" step="1" inputmode="numeric" value="12" autocomplete="off">
+                  </div>
+                </div>
+                <p class="hint">Geleistete Vorauszahlungen gesamt: <strong id="prepaid-total">—</strong></p>
+              </fieldset>
+
+              <!-- D: Abrechnungsjahr -->
+              <fieldset class="block">
+                <legend><span class="block-no">D</span> Abrechnungszeitraum</legend>
+                <div class="field">
+                  <label for="year">Abrechnungsjahr</label>
+                  <select id="year">
+                    <option value="2026" selected>Abrechnungsjahr 2026 (Abrechnung 2027)</option>
+                    <option value="2027">Abrechnungsjahr 2027 (Abrechnung 2028)</option>
+                  </select>
+                </div>
+              </fieldset>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="berechnen">Abrechnung berechnen</button>
+                <button type="button" class="btn btn-ghost" id="reset-btn">Zurücksetzen</button>
+                <button type="button" class="btn btn-mini" id="copy-link">Link kopieren</button>
+              </div>
+              <p class="form-footnote">Ihre Eingaben bleiben in diesem Browser (localStorage) — nichts wird hochgeladen oder gespeichert.</p>
+            </form>
+          </div>
+
+          <div class="result-stack">
+            <div class="card receipt" id="ergebnis" data-status="nachzahlung" aria-live="polite">
+              <div class="receipt-top">
+                <div>
+                  <p class="receipt-brand">Nebenblick</p>
+                  <p class="receipt-sub">Ihre Abrechnung · <span id="jahr-label">2026</span></p>
+                </div>
+                <span class="stamp" id="stamp" data-status="nachzahlung">NACHZAHLUNG</span>
+              </div>
+
+              <div class="receipt-total">
+                <p class="receipt-kicker" id="result-kicker">Voraussichtliche Nachzahlung</p>
+                <p class="receipt-big" id="result-big">—</p>
+                <p class="receipt-note" id="result-note">—</p>
+              </div>
+
+              <div class="receipt-rows">
+                <div class="rrow"><span>Summe Ihrer Betriebskosten</span><b id="result-costs">—</b></div>
+                <div class="rrow"><span>Geleistete Vorauszahlungen (<span id="result-prepaid-detail">—</span>)</span><b id="result-prepaid">—</b></div>
+              </div>
+
+              <div class="invalid-box" id="invalid-box" hidden></div>
+
+              <div class="receipt-table-wrap">
+                <table class="receipt-table" id="result-table">
+                  <caption class="sr-only">Aufstellung Ihrer Betriebskosten</caption>
+                  <thead>
+                    <tr><th scope="col">Kostenart</th><th scope="col">Gesamt</th><th scope="col">Schlüssel</th><th scope="col">Ihr Anteil</th></tr>
+                  </thead>
+                  <tbody id="result-rows"></tbody>
+                  <tfoot>
+                    <tr><th scope="row">Summe</th><td id="foot-total">—</td><td></td><td id="foot-unit">—</td></tr>
+                  </tfoot>
+                </table>
+              </div>
+
+              <p class="receipt-share" id="result-share">—</p>
+
+              <div class="result-actions">
+                <button type="button" class="btn btn-soft" id="copy-result">Ergebnis kopieren</button>
+              </div>
+              <div class="receipt-tear" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SO GEHT'S ============================== -->
+    <section id="anleitung" class="guide-section" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">So geht’s</p>
+          <h2 id="guide-title">In vier Schritten zur eigenen Nachrechnung</h2>
+        </div>
+        <div class="guide-grid">
+          <article class="guide-card card">
+            <span class="guide-no">01</span>
+            <h3>Grunddaten aus dem Mietvertrag</h3>
+            <p>Tragen Sie die Gesamtwohnfläche des Gebäudes und Ihre Wohnfläche ein. Aus dem Verhältnis ergibt sich Ihr Wohnflächenanteil — im Beispiel 68 m² von 320 m² = 21,25 %. Für den Personenschlüssel brauchen Sie die Zahl der Personen im Gebäude und in Ihrer Wohnung.</p>
+          </article>
+          <article class="guide-card card">
+            <span class="guide-no">02</span>
+            <h3>Kostenarten und Schlüssel</h3>
+            <p>Jede Betriebskostenart wird nach dem Schlüssel verteilt, der im Mietvertrag vereinbart ist: Wohnfläche (Grundsteuer, Reinigung, Beleuchtung, Versicherung, Garten), Personen (häufig Müll, teils Wasser) oder Verbrauch (Heizung, Warmwasser). Liegt nur die Gesamtsumme vor, wechseln Sie auf „Nur Gesamtbetrag“.</p>
+          </article>
+          <article class="guide-card card">
+            <span class="guide-no">03</span>
+            <h3>Heizkosten: 50 bis 70 % nach Verbrauch</h3>
+            <p>Nach § 7 und § 8 HeizkostenV müssen mindestens 50 % und höchstens 70 % der Heiz- und Warmwasserkosten nach dem erfassten Verbrauch verteilt werden, der Rest nach Wohnfläche. Die verbrauchsabhängige Abrechnung ist Pflicht; ohne sie darf der Vermieter nur bis zu 50 % nach Wohnfläche umlegen und der Mieter die Heizkosten um 15 % kürzen.</p>
+          </article>
+          <article class="guide-card card">
+            <span class="guide-no">04</span>
+            <h3>Vorauszahlungen abziehen</h3>
+            <p>Multiplizieren Sie die monatliche Vorauszahlung mit der Zahl der Monate und ziehen Sie das Ergebnis von Ihrem Kostenanteil ab. Ist der Kostenanteil höher, entsteht eine Nachzahlung; ist er niedriger, ein Guthaben. Die Abrechnung muss spätestens 12 Monate nach Ende des Abrechnungszeitraums zugehen (§ 556 Abs. 3 BGB).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== KOSTENARTEN ============================== -->
+    <section id="kostenarten" class="limits-section" aria-labelledby="limits-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">§ 2 BetrKV · HeizKV · § 556 BGB</p>
+          <h2 id="limits-title">Die wichtigsten Regeln auf einen Blick</h2>
+        </div>
+        <div class="card table-card">
+          <div class="table-wrap">
+            <table class="rule-table">
+              <thead>
+                <tr><th scope="col">Thema</th><th scope="col">Regel</th><th scope="col">Grundlage</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Umfang der Betriebskosten</th><td><strong>17 laufende Kostenarten</strong> — abschließender Katalog, u. a. Grundsteuer, Wasser, Heizung, Müll, Reinigung, Versicherung, Hauswart</td><td>§ 2 BetrKV</td></tr>
+                <tr><th scope="row">Umlagefähig ist nur …</th><td>was im Mietvertrag wirksam vereinbart ist; Instandhaltung und Verwaltungskosten zählen nicht dazu</td><td>§ 556 Abs. 1 BGB · § 1 BetrKV</td></tr>
+                <tr><th scope="row">Verteilung durch den Vermieter</th><td>angemessener Schlüssel — Wohnfläche, Personen oder Verbrauch</td><td>§ 556a Abs. 1 BGB</td></tr>
+                <tr><th scope="row">Heizung und Warmwasser</th><td><strong>50–70 % nach Verbrauch</strong>, der Rest nach Wohnfläche</td><td>§ 7 · § 8 HeizkostenV</td></tr>
+                <tr><th scope="row">Keine Verbrauchserfassung</th><td>höchstens 50 % nach Wohnfläche; Kürzungsrecht des Mieters <strong>15 %</strong></td><td>§ 12 HeizkostenV</td></tr>
+                <tr><th scope="row">Abrechnungsfrist</th><td>bis zum Ablauf des <strong>12. Monats</strong> nach Ende des Abrechnungszeitraums; danach keine Nachforderung, wenn der Vermieter die Verspätung zu vertreten hat</td><td>§ 556 Abs. 3 Satz 2 BGB</td></tr>
+                <tr><th scope="row">Einwendungsfrist des Mieters</th><td><strong>12 Monate</strong> nach Zugang der Abrechnung</td><td>§ 556 Abs. 3 Satz 5 BGB</td></tr>
+                <tr><th scope="row">CO2-Kosten</th><td>werden zwischen Vermieter und Mieter aufgeteilt; fehlt der CO2-Anteil in der Abrechnung, kann der Mieter die Heizkosten um <strong>3 %</strong> kürzen</td><td>§ 5 · § 7 Abs. 4 CO2KostAufG</td></tr>
+                <tr><th scope="row">Fernablesbare Zähler</th><td>nicht fernablesbare Geräte bis <strong>31.12.2026</strong> nachrüsten oder austauschen; mit fernablesbaren Geräten monatliche Verbrauchsinformation</td><td>§ 5 Abs. 3 · § 6a HeizkostenV</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-foot">Stand 23.12.2026. Die Tabelle fasst die wichtigsten Regeln zusammen und ist keine Rechtsberatung — maßgeblich ist das Gesetz und Ihre Vereinbarung im Einzelfall.</p>
+        </div>
+
+        <div class="costref-grid">
+          <article class="card costref-card">
+            <h3>Nach Wohnfläche (m²)</h3>
+            <p>Grundsteuer, Wasser und Entwässerung (wenn nicht verbrauchsabhängig), Hausreinigung, Hauswart, Beleuchtung, Versicherung, Gartenpflege, Schornsteinreinigung.</p>
+          </article>
+          <article class="card costref-card">
+            <h3>Nach Personen</h3>
+            <p>Müllbeseitigung, häufig Wasser und Entwässerung sowie Kosten der Wäschepflege — immer nur, wenn der Schlüssel im Mietvertrag so vereinbart ist.</p>
+          </article>
+          <article class="card costref-card">
+            <h3>Nach Verbrauch</h3>
+            <p>Heizung und Warmwasser nach Heizkostenverordnung (50–70 % Verbrauch, Rest Wohnfläche) sowie einzelne verbrauchsabhängige Wasserzähler.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== FAQ ============================== -->
+    <section id="faq" class="faq-section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Häufige Fragen</p>
+          <h2 id="faq-title">Nebenblick FAQ</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Wie berechnet man die Nebenkosten für eine Wohnung?</summary>
+            <p>Die Gesamtkosten jeder Kostenart werden auf die Mieter verteilt — je nach Umlageschlüssel nach Wohnfläche, Personenzahl oder Verbrauch. Ihr Anteil ergibt sich aus Ihrem Wohnflächenanteil (Wohnfläche der Wohnung geteilt durch die Gesamtwohnfläche), Ihrem Personenanteil oder Ihrem Verbrauchsanteil. Von der Summe Ihrer Anteile werden die geleisteten Vorauszahlungen abgezogen: Ist der Betrag höher, entsteht eine Nachzahlung; ist er niedriger, ein Guthaben. Der Rechner stellt genau diese Schritte in einer Aufstellung dar.</p>
+          </details>
+          <details>
+            <summary>Welche Umlageschlüssel gibt es für Betriebskosten?</summary>
+            <p>Üblich sind die Wohnfläche (m²), die Zahl der Personen und der Verbrauch. Welcher Schlüssel gilt, ergibt sich aus dem Mietvertrag und muss dort wirksam vereinbart sein. Bei Wohnfläche und Personen wird nach dem Verhältnis verteilt (zum Beispiel 68 m² von 320 m² = 21,25 %). Verbrauchsabhängig abgerechnet werden vor allem Heizung und Warmwasser nach der Heizkostenverordnung.</p>
+          </details>
+          <details>
+            <summary>Wie hoch ist mein Anteil nach Wohnfläche?</summary>
+            <p>Ihr Wohnflächenanteil ist Ihre Wohnfläche geteilt durch die Gesamtwohnfläche des Gebäudes. Bei 68 m² von 320 m² beträgt er 21,25 %. Diesen Prozentsatz wendet der Rechner auf alle Kostenarten an, die nach Wohnfläche abgerechnet werden — etwa Grundsteuer, Reinigung, Beleuchtung, Versicherung oder Gartenpflege.</p>
+          </details>
+          <details>
+            <summary>Wie werden Heizung und Warmwasser abgerechnet?</summary>
+            <p>Nach § 7 und § 8 der Heizkostenverordnung müssen mindestens 50 % und höchstens 70 % der Heiz- und Warmwasserkosten nach dem erfassten Verbrauch verteilt werden; der Rest wird nach Wohnfläche aufgeteilt. In der Praxis liegt die Verbrauchsquote meist bei 60 % bis 70 %. Den verbrauchsabhängigen Teil können Sie im Rechner über den Schlüssel „Verbrauch“ und Ihren Verbrauchsanteil in Prozent abbilden; fragen Sie Ihre Hausverwaltung nach diesem Wert.</p>
+          </details>
+          <details>
+            <summary>Bis wann muss der Vermieter die Nebenkostenabrechnung zustellen?</summary>
+            <p>Nach § 556 Abs. 3 BGB muss die Abrechnung dem Mieter spätestens bis zum Ablauf des zwölften Monats nach Ende des Abrechnungszeitraums mitgeteilt werden. Nach Ablauf dieser Frist kann der Vermieter eine Nachforderung nur noch geltend machen, wenn er die verspätete Mitteilung nicht zu vertreten hat. Ein Guthaben muss er dagegen auch nach Ablauf der Frist auszahlen.</p>
+          </details>
+          <details>
+            <summary>Wie lange kann ich Einwendungen gegen die Abrechnung erheben?</summary>
+            <p>Einwendungen gegen die Abrechnung müssen dem Vermieter spätestens bis zum Ablauf des zwölften Monats nach Zugang der Abrechnung mitgeteilt werden (§ 556 Abs. 3 Satz 5 BGB). Nach dieser Frist sind Einwendungen ausgeschlossen, es sei denn, Sie haben die Verspätung nicht zu vertreten. Prüfen Sie die Abrechnung deshalb zeitnah, zum Beispiel mit diesem Rechner.</p>
+          </details>
+          <details>
+            <summary>Was ist der Unterschied zwischen Vorauszahlung und Nachzahlung?</summary>
+            <p>Die Vorauszahlung ist ein monatlicher Abschlag auf die Betriebskosten, den Sie das Jahr über an den Vermieter zahlen. Nach Ende des Abrechnungszeitraums werden die tatsächlichen Kosten aufgeteilt. Liegen Ihre tatsächlichen Kosten über den geleisteten Vorauszahlungen, müssen Sie die Differenz als Nachzahlung leisten. Liegen sie darunter, erhalten Sie die Differenz als Guthaben zurück.</p>
+          </details>
+          <details>
+            <summary>Was ist ein Guthaben und wann muss es ausgezahlt werden?</summary>
+            <p>Ein Guthaben entsteht, wenn Ihre geleisteten Vorauszahlungen höher sind als Ihr Anteil an den tatsächlichen Betriebskosten. Der Vermieter muss das Guthaben auszahlen beziehungsweise mit der nächsten Miete verrechnen. Das Guthaben ist nach der Abrechnung fällig; eine Zahlungsfrist von 30 Tagen nach Zugang der Abrechnung ist üblich, für die Auszahlung eines Guthabens gilt eine solche Frist aber nicht automatisch. Verlangen Sie die Auszahlung schriftlich mit Fristsetzung.</p>
+          </details>
+          <details>
+            <summary>Welche Kostenarten sind nach § 2 BetrKV umlagefähig?</summary>
+            <p>§ 2 BetrKV nennt 17 laufende Kostenarten, unter anderem Grundsteuer, Wasser und Entwässerung, Heizung, Warmwasser, Aufzug, Müllbeseitigung, Gebäudereinigung, Gartenpflege, Beleuchtung, Schornsteinreinigung, Sach- und Haftpflichtversicherung, Hauswart, Gemeinschaftsantenne, Wäschepflege sowie sonstige Betriebskosten. Umlagefähig ist nur, was im Mietvertrag wirksam vereinbart ist; Instandhaltung und Verwaltungskosten gehören nicht dazu.</p>
+          </details>
+          <details>
+            <summary>Ist der Rechner verbindlich?</summary>
+            <p>Nein. Nebenblick ist ein kostenloses Hilfsmittel zur ersten Orientierung und ersetzt keine Rechts- oder Steuerberatung. Die Ergebnisse sind vereinfachte Schätzungen auf Grundlage der Betriebskostenverordnung (BetrKV), der Heizkostenverordnung und von § 556 BGB in der am 23. Dezember 2026 geprüften Fassung. Für eine verbindliche Prüfung Ihrer Abrechnung wenden Sie sich an einen Mieterverein, eine Anwältin oder einen Anwalt oder Ihre Steuerberatung.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== QUELLEN ============================== -->
+    <section id="quellen" class="sources-section" aria-labelledby="sources-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="sec-eyebrow">Quellen</p>
+          <h2 id="sources-title">Amtliche Grundlagen, die wir geprüft haben</h2>
+        </div>
+        <div class="source-grid">
+          <a class="source-link card" href="https://www.gesetze-im-internet.de/bgb/__556.html" target="_blank" rel="noopener">
+            <span class="source-kicker">Gesetz</span>
+            <strong>§ 556 BGB — Vereinbarungen über Betriebskosten</strong>
+            <span>Abrechnungsfrist 12 Monate · Einwendungsfrist 12 Monate</span>
+          </a>
+          <a class="source-link card" href="https://www.gesetze-im-internet.de/betrkv/__2.html" target="_blank" rel="noopener">
+            <span class="source-kicker">Verordnung</span>
+            <strong>§ 2 BetrKV — Aufstellung der Betriebskosten</strong>
+            <span>Die 17 umlagefähigen Kostenarten im Wortlaut</span>
+          </a>
+          <a class="source-link card" href="https://www.gesetze-im-internet.de/heizkostenv/__7.html" target="_blank" rel="noopener">
+            <span class="source-kicker">Verordnung</span>
+            <strong>§ 7 HeizkostenV — Verteilung der Heizkosten</strong>
+            <span>Mindestens 50 %, höchstens 70 % nach Verbrauch</span>
+          </a>
+          <a class="source-link card" href="https://www.gesetze-im-internet.de/heizkostenv/__5.html" target="_blank" rel="noopener">
+            <span class="source-kicker">Verordnung</span>
+            <strong>§ 5 HeizkostenV — Ausstattung zur Verbrauchserfassung</strong>
+            <span>Fernablesbarkeit und Nachrüstpflicht bis 31.12.2026</span>
+          </a>
+          <a class="source-link card" href="https://www.gesetze-im-internet.de/co2kostaufg/__7.html" target="_blank" rel="noopener">
+            <span class="source-kicker">Gesetz</span>
+            <strong>§ 7 CO2KostAufG — Abrechnung des CO2-Anteils</strong>
+            <span>CO2-Kosten zwischen Vermieter und Mieter · 3-%-Kürzungsrecht</span>
+          </a>
+          <a class="source-link card" href="https://verbraucherzentrale-energieberatung.de/energie-sparen/nebenkostenabrechnung/" target="_blank" rel="noopener">
+            <span class="source-kicker">Verbraucherzentrale</span>
+            <strong>Nebenkostenabrechnung — Abrechnungs- und Zahlungsfristen</strong>
+            <span>Verständliche Übersicht für Mieterinnen und Mieter</span>
+          </a>
+        </div>
+
+        <div class="disclaimer card" id="disclaimer">
+          <h3>Orientierung, keine Rechts- oder Steuerberatung</h3>
+          <p>Nebenblick ist ein kostenloses Hilfsmittel von <strong>KJI Studio</strong> zur ersten Orientierung. Der Rechner ersetzt keine Rechts-, Steuer- oder Mietberatung und keine verbindliche Auskunft. Die Ergebnisse sind vereinfachte Schätzungen auf Grundlage der Betriebskostenverordnung (BetrKV), der Heizkostenverordnung (HeizKV) und von § 556 BGB in der am <strong>23. Dezember 2026</strong> geprüften Fassung. Sonderfälle wie Gewerberaum, unterjähriger Auszug, Staffelmieten, die CO2-Kostenaufteilung im Einzelnen und die Einkommensteuer sind nicht vollständig abgebildet. Prüfen Sie die aktuelle Rechtslage und Ihre persönliche Situation stets beim Bundesministerium der Justiz, bei einem Mieterverein, einem Anwalt oder Ihrer Steuerberatung.</p>
+          <p class="disclaimer-meta">Geprüft 2026-12-23 · BetrKV § 2 · HeizKV § 5/§ 7/§ 8/§ 12 · § 556 Abs. 3 BGB · CO2KostAufG § 7</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Produktkarte (Vermieter-Paket Deutschland 2027) — rendered from config.js -->
+  <div class="slot-stack">
+    <div id="promo-slot" class="container slot" hidden></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">Nebenblick</p>
+        <p class="footer-desc">Nebenkostenabrechnung-Rechner nach BetrKV &amp; HeizKV · Stand 2026/2027 · von KJI Studio · kostenloses Web-Tool</p>
+      </div>
+      <div class="footer-meta">
+        <a href="#rechner">Rechner</a>
+        <a href="#anleitung">So geht’s</a>
+        <a href="#kostenarten">Kostenarten</a>
+        <a href="#faq">FAQ</a>
+        <a href="#quellen">Quellen</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
